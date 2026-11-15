@@ -1,0 +1,23 @@
+\begin{table}[!htb]
+\centering
+\caption{E3: run-time attacks on policies trained without attack. Deadline-miss rate and mean latency of honest devices (mean $\pm$ 95\% CI).}
+\label{tab:runtime}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{A1, $\rho=0.2$} & \multicolumn{2}{c}{A1, $\rho=0.4$} & \multicolumn{2}{c}{A2, $\rho=0.2$} & \multicolumn{2}{c}{A2, $\rho=0.4$} \\
+\textbf{Method} & Miss (\%) & Lat. (ms) & Miss (\%) & Lat. (ms) & Miss (\%) & Lat. (ms) & Miss (\%) & Lat. (ms) \\
+\midrule
+MAPPO & 0.27 $\pm$ 0.10 & 457 $\pm$ 25 & 1.10 $\pm$ 0.27 & 586 $\pm$ 37 & 4.18 $\pm$ 1.12 & 506 $\pm$ 28 & 11.97 $\pm$ 1.60 & 631 $\pm$ 43 \\
+IPPO & 0.43 $\pm$ 0.38 & 460 $\pm$ 52 & 1.24 $\pm$ 0.65 & 598 $\pm$ 49 & 4.22 $\pm$ 1.60 & 509 $\pm$ 50 & 11.84 $\pm$ 2.11 & 644 $\pm$ 53 \\
+MAPPO-SA & 0.47 $\pm$ 0.24 & 552 $\pm$ 57 & 1.53 $\pm$ 0.46 & 669 $\pm$ 18 & 5.13 $\pm$ 0.37 & 599 $\pm$ 62 & 14.09 $\pm$ 0.90 & 715 $\pm$ 21 \\
+MAPPO-TM & 0.20 $\pm$ 0.15 & 248 $\pm$ 26 & 0.96 $\pm$ 0.40 & 328 $\pm$ 43 & 0.57 $\pm$ 0.32 & 246 $\pm$ 27 & 5.51 $\pm$ 1.32 & 305 $\pm$ 41 \\
+MAPPO-Rep & 0.11 $\pm$ 0.08 & 242 $\pm$ 25 & 0.12 $\pm$ 0.10 & 274 $\pm$ 50 & 0.15 $\pm$ 0.09 & 228 $\pm$ 26 & 0.16 $\pm$ 0.10 & 224 $\pm$ 33 \\
+\VA & 0.06 $\pm$ 0.07 & 242 $\pm$ 32 & 0.05 $\pm$ 0.05 & 245 $\pm$ 36 & 0.08 $\pm$ 0.10 & 242 $\pm$ 40 & 0.09 $\pm$ 0.10 & 248 $\pm$ 53 \\
+Oracle & 0.12 $\pm$ 0.13 & 253 $\pm$ 40 & 0.11 $\pm$ 0.11 & 255 $\pm$ 46 & 0.14 $\pm$ 0.15 & 251 $\pm$ 41 & 0.14 $\pm$ 0.14 & 254 $\pm$ 49 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

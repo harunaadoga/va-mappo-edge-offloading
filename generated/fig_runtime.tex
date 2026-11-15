@@ -1,0 +1,72 @@
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 2, horizontal sep=1.35cm, vertical sep=1.9cm},
+  width=5.0cm, height=4.2cm, xlabel={$\rho$}, xtick={0,0.1,0.2,0.3,0.4}, tick label style={font=\scriptsize},
+  label style={font=\scriptsize}, title style={font=\scriptsize}, grid=major, grid style={gray!20},
+  legend style={font=\scriptsize, legend columns=4, /tikz/every even column/.append style={column sep=0.2cm}},
+  error bars/y dir=both, error bars/y explicit, every axis plot/.append style={mark size=1.4pt}]
+\nextgroupplot[title={A1: Miss rate (\%)}, legend to name=rtlegend]
+\addplot[black, mark=square*] coordinates {(0,0.1386) +- (0,0.1296) (0.1,0.1475) +- (0,0.08149) (0.2,0.2672) +- (0,0.1036) (0.3,0.5587) +- (0,0.1721) (0.4,1.096) +- (0,0.2742)};
+\addlegendentry{MAPPO}
+\addplot[gray, mark=square] coordinates {(0,0.1859) +- (0,0.2497) (0.1,0.2451) +- (0,0.246) (0.2,0.4262) +- (0,0.3807) (0.3,0.7361) +- (0,0.521) (0.4,1.244) +- (0,0.6474)};
+\addlegendentry{IPPO}
+\addplot[brown, mark=triangle] coordinates {(0,0.1906) +- (0,0.1966) (0.1,0.2792) +- (0,0.206) (0.2,0.4729) +- (0,0.2371) (0.3,0.8569) +- (0,0.2674) (0.4,1.53) +- (0,0.4565)};
+\addlegendentry{MAPPO-SA}
+\addplot[orange, mark=diamond*] coordinates {(0,0.1409) +- (0,0.1588) (0.1,0.1411) +- (0,0.1555) (0.2,0.1978) +- (0,0.1531) (0.3,0.4482) +- (0,0.1883) (0.4,0.9586) +- (0,0.395)};
+\addlegendentry{MAPPO-TM}
+\addplot[violet, mark=o] coordinates {(0,0.1024) +- (0,0.1009) (0.1,0.1074) +- (0,0.08571) (0.2,0.1137) +- (0,0.08251) (0.3,0.1277) +- (0,0.09342) (0.4,0.1248) +- (0,0.1008)};
+\addlegendentry{MAPPO-Rep}
+\addplot[blue, mark=*] coordinates {(0,0.06893) +- (0,0.07096) (0.1,0.06632) +- (0,0.06853) (0.2,0.05914) +- (0,0.07148) (0.3,0.06206) +- (0,0.05981) (0.4,0.05266) +- (0,0.05285)};
+\addlegendentry{\VA}
+\addplot[green!50!black, mark=x] coordinates {(0,0.1386) +- (0,0.1296) (0.1,0.1374) +- (0,0.1292) (0.2,0.116) +- (0,0.128) (0.3,0.1322) +- (0,0.127) (0.4,0.1143) +- (0,0.1059)};
+\addlegendentry{Oracle}
+\nextgroupplot[title={A1: Mean latency (ms)}]
+\addplot[black, mark=square*] coordinates {(0,260.6) +- (0,43) (0.1,373.1) +- (0,34.26) (0.2,456.8) +- (0,25.18) (0.3,535.6) +- (0,43.24) (0.4,586.5) +- (0,37.06)};
+\addplot[gray, mark=square] coordinates {(0,248.5) +- (0,68.14) (0.1,369.9) +- (0,65.29) (0.2,460) +- (0,51.54) (0.3,543.8) +- (0,66.58) (0.4,597.6) +- (0,48.92)};
+\addplot[brown, mark=triangle] coordinates {(0,385.1) +- (0,96.41) (0.1,484.8) +- (0,75.16) (0.2,552.5) +- (0,57.06) (0.3,625.1) +- (0,23.14) (0.4,669.4) +- (0,18.42)};
+\addplot[orange, mark=diamond*] coordinates {(0,238.8) +- (0,26.72) (0.1,241.5) +- (0,25.73) (0.2,247.9) +- (0,25.57) (0.3,292.1) +- (0,42.98) (0.4,327.9) +- (0,42.71)};
+\addplot[violet, mark=o] coordinates {(0,244) +- (0,36.75) (0.1,243.3) +- (0,31.47) (0.2,242.4) +- (0,24.54) (0.3,263) +- (0,39.38) (0.4,273.6) +- (0,50.19)};
+\addplot[blue, mark=*] coordinates {(0,246.3) +- (0,37.23) (0.1,246.2) +- (0,35.82) (0.2,242) +- (0,31.9) (0.3,247.5) +- (0,33.2) (0.4,244.7) +- (0,35.7)};
+\addplot[green!50!black, mark=x] coordinates {(0,260.6) +- (0,43) (0.1,260) +- (0,42.34) (0.2,252.6) +- (0,39.78) (0.3,259.2) +- (0,42.49) (0.4,254.7) +- (0,45.83)};
+\nextgroupplot[title={A1: Energy/task (mJ)}]
+\addplot[black, mark=square*] coordinates {(0,13.98) +- (0,0.5502) (0.1,13.53) +- (0,0.6695) (0.2,13.18) +- (0,0.8871) (0.3,13.06) +- (0,1.076) (0.4,12.97) +- (0,1.211)};
+\addplot[gray, mark=square] coordinates {(0,14.47) +- (0,1.672) (0.1,13.82) +- (0,1.411) (0.2,13.29) +- (0,1.447) (0.3,13.04) +- (0,1.333) (0.4,12.87) +- (0,1.58)};
+\addplot[brown, mark=triangle] coordinates {(0,13.55) +- (0,1.423) (0.1,12.75) +- (0,1.134) (0.2,12.16) +- (0,0.9628) (0.3,11.79) +- (0,0.5424) (0.4,11.53) +- (0,0.5555)};
+\addplot[orange, mark=diamond*] coordinates {(0,14.58) +- (0,0.5357) (0.1,14.46) +- (0,0.4906) (0.2,14.16) +- (0,0.6728) (0.3,13.93) +- (0,0.5738) (0.4,13.69) +- (0,0.832)};
+\addplot[violet, mark=o] coordinates {(0,14.28) +- (0,0.5767) (0.1,14.37) +- (0,0.6676) (0.2,14.21) +- (0,0.7325) (0.3,14.14) +- (0,0.6842) (0.4,13.97) +- (0,0.9276)};
+\addplot[blue, mark=*] coordinates {(0,14.14) +- (0,0.521) (0.1,14.15) +- (0,0.5021) (0.2,14.04) +- (0,0.5851) (0.3,14.11) +- (0,0.4696) (0.4,14.15) +- (0,0.5233)};
+\addplot[green!50!black, mark=x] coordinates {(0,13.98) +- (0,0.5502) (0.1,14.01) +- (0,0.5482) (0.2,13.94) +- (0,0.6262) (0.3,14) +- (0,0.5675) (0.4,14.06) +- (0,0.5399)};
+\nextgroupplot[title={A2: Miss rate (\%)}]
+\addplot[black, mark=square*] coordinates {(0,0.1386) +- (0,0.1296) (0.1,1.496) +- (0,0.3317) (0.2,4.181) +- (0,1.118) (0.3,7.856) +- (0,1.535) (0.4,11.97) +- (0,1.604)};
+\addplot[gray, mark=square] coordinates {(0,0.1859) +- (0,0.2497) (0.1,1.547) +- (0,0.5152) (0.2,4.22) +- (0,1.597) (0.3,7.865) +- (0,2.423) (0.4,11.84) +- (0,2.108)};
+\addplot[brown, mark=triangle] coordinates {(0,0.1906) +- (0,0.1966) (0.1,1.967) +- (0,0.2938) (0.2,5.128) +- (0,0.373) (0.3,9.414) +- (0,1.531) (0.4,14.09) +- (0,0.899)};
+\addplot[orange, mark=diamond*] coordinates {(0,0.1409) +- (0,0.1588) (0.1,0.1619) +- (0,0.1636) (0.2,0.5739) +- (0,0.3163) (0.3,2.359) +- (0,0.9109) (0.4,5.508) +- (0,1.319)};
+\addplot[violet, mark=o] coordinates {(0,0.1024) +- (0,0.1009) (0.1,0.1456) +- (0,0.1195) (0.2,0.1537) +- (0,0.09129) (0.3,0.192) +- (0,0.1761) (0.4,0.1569) +- (0,0.1013)};
+\addplot[blue, mark=*] coordinates {(0,0.06893) +- (0,0.07096) (0.1,0.08555) +- (0,0.09433) (0.2,0.08149) +- (0,0.1005) (0.3,0.09323) +- (0,0.09318) (0.4,0.08613) +- (0,0.09517)};
+\addplot[green!50!black, mark=x] coordinates {(0,0.1386) +- (0,0.1296) (0.1,0.1631) +- (0,0.1654) (0.2,0.1403) +- (0,0.1538) (0.3,0.1657) +- (0,0.1767) (0.4,0.1392) +- (0,0.1398)};
+\nextgroupplot[title={A2: Mean latency (ms)}]
+\addplot[black, mark=square*] coordinates {(0,260.6) +- (0,43) (0.1,408.5) +- (0,38.72) (0.2,505.9) +- (0,27.66) (0.3,587.4) +- (0,55.31) (0.4,631) +- (0,43.33)};
+\addplot[gray, mark=square] coordinates {(0,248.5) +- (0,68.14) (0.1,405) +- (0,68.41) (0.2,508.9) +- (0,50.27) (0.3,596.1) +- (0,72.84) (0.4,643.6) +- (0,53.49)};
+\addplot[brown, mark=triangle] coordinates {(0,385.1) +- (0,96.41) (0.1,517.7) +- (0,75.31) (0.2,599) +- (0,61.53) (0.3,674.8) +- (0,11.6) (0.4,714.8) +- (0,21.01)};
+\addplot[orange, mark=diamond*] coordinates {(0,238.8) +- (0,26.72) (0.1,241.7) +- (0,26.44) (0.2,246.2) +- (0,27.37) (0.3,282.9) +- (0,43.13) (0.4,304.6) +- (0,40.56)};
+\addplot[violet, mark=o] coordinates {(0,244) +- (0,36.75) (0.1,237.6) +- (0,31.13) (0.2,228.1) +- (0,26.49) (0.3,233.2) +- (0,33.5) (0.4,223.8) +- (0,32.76)};
+\addplot[blue, mark=*] coordinates {(0,246.3) +- (0,37.23) (0.1,246.5) +- (0,38.54) (0.2,241.8) +- (0,39.62) (0.3,249.3) +- (0,45.68) (0.4,247.5) +- (0,52.57)};
+\addplot[green!50!black, mark=x] coordinates {(0,260.6) +- (0,43) (0.1,259.6) +- (0,41.81) (0.2,251) +- (0,40.71) (0.3,259.3) +- (0,43.41) (0.4,253.6) +- (0,49.36)};
+\nextgroupplot[title={A2: Energy/task (mJ)}]
+\addplot[black, mark=square*] coordinates {(0,13.98) +- (0,0.5502) (0.1,13.6) +- (0,0.7913) (0.2,13.23) +- (0,1.145) (0.3,12.96) +- (0,1.476) (0.4,12.72) +- (0,1.752)};
+\addplot[gray, mark=square] coordinates {(0,14.47) +- (0,1.672) (0.1,13.88) +- (0,1.538) (0.2,13.3) +- (0,1.862) (0.3,12.89) +- (0,1.995) (0.4,12.58) +- (0,2.236)};
+\addplot[brown, mark=triangle] coordinates {(0,13.55) +- (0,1.423) (0.1,12.64) +- (0,1.091) (0.2,11.87) +- (0,0.9774) (0.3,11.22) +- (0,0.5891) (0.4,10.64) +- (0,0.5128)};
+\addplot[orange, mark=diamond*] coordinates {(0,14.58) +- (0,0.5357) (0.1,14.43) +- (0,0.4692) (0.2,14.15) +- (0,0.6586) (0.3,13.94) +- (0,0.6268) (0.4,13.69) +- (0,0.9313)};
+\addplot[violet, mark=o] coordinates {(0,14.28) +- (0,0.5767) (0.1,14.65) +- (0,0.8538) (0.2,14.78) +- (0,0.9912) (0.3,15.03) +- (0,1.056) (0.4,15.15) +- (0,1.11)};
+\addplot[blue, mark=*] coordinates {(0,14.14) +- (0,0.521) (0.1,14.12) +- (0,0.5117) (0.2,13.99) +- (0,0.5598) (0.3,14.07) +- (0,0.5562) (0.4,14.09) +- (0,0.5668)};
+\addplot[green!50!black, mark=x] coordinates {(0,13.98) +- (0,0.5502) (0.1,13.99) +- (0,0.5466) (0.2,13.93) +- (0,0.6016) (0.3,14) +- (0,0.5887) (0.4,14.05) +- (0,0.5305)};
+\end{groupplot}
+\end{tikzpicture}
+
+\pgfplotslegendfromname{rtlegend}
+\caption{E2 and E3: run-time attacks on policies trained without attack. Honest devices' deadline-miss rate,
+mean latency and energy per completed task against the compromised fraction $\rho$, for the selfish (A1, top)
+and energy-depletion (A2, bottom) attackers. Error bars are 95\% confidence intervals over seeds.}
+\label{fig:runtime}
+\end{figure}

@@ -1,0 +1,23 @@
+\begin{table}[!htb]
+\centering
+\caption{E3: policies trained and evaluated under attack. Deadline-miss rate (\%), mean latency (ms) and energy per task (mJ) of honest devices (mean $\pm$ 95\% CI).}
+\label{tab:train}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{3}{c}{A1, $\rho=0.2$} & \multicolumn{3}{c}{A1, $\rho=0.4$} & \multicolumn{3}{c}{A2, $\rho=0.2$} & \multicolumn{3}{c}{A2, $\rho=0.4$} \\
+\textbf{Method} & Miss & Lat. & Energy & Miss & Lat. & Energy & Miss & Lat. & Energy & Miss & Lat. & Energy \\
+\midrule
+MAPPO & 0.38 $\pm$ 0.14 & 496 $\pm$ 23 & 12.28 $\pm$ 0.55 & 1.28 $\pm$ 0.24 & 632 $\pm$ 26 & 11.72 $\pm$ 0.73 & 4.17 $\pm$ 0.50 & 486 $\pm$ 29 & 13.70 $\pm$ 0.65 & 10.30 $\pm$ 1.68 & 588 $\pm$ 52 & 14.57 $\pm$ 2.44 \\
+IPPO & 0.36 $\pm$ 0.15 & 469 $\pm$ 27 & 13.13 $\pm$ 1.02 & 1.27 $\pm$ 0.27 & 608 $\pm$ 38 & 12.73 $\pm$ 0.83 & 4.21 $\pm$ 0.90 & 495 $\pm$ 27 & 13.57 $\pm$ 1.44 & 10.48 $\pm$ 2.13 & 642 $\pm$ 81 & 14.04 $\pm$ 2.98 \\
+MAPPO-SA & 0.38 $\pm$ 0.22 & 513 $\pm$ 47 & 12.24 $\pm$ 0.60 & 1.44 $\pm$ 0.47 & 646 $\pm$ 39 & 11.49 $\pm$ 0.49 & 4.31 $\pm$ 0.48 & 516 $\pm$ 31 & 13.11 $\pm$ 0.86 & 10.87 $\pm$ 1.86 & 611 $\pm$ 56 & 13.75 $\pm$ 1.14 \\
+MAPPO-TM & 0.19 $\pm$ 0.17 & 293 $\pm$ 37 & 13.31 $\pm$ 0.64 & 0.94 $\pm$ 0.26 & 372 $\pm$ 39 & 12.82 $\pm$ 0.61 & 0.65 $\pm$ 0.54 & 263 $\pm$ 38 & 14.02 $\pm$ 0.73 & 5.32 $\pm$ 1.89 & 315 $\pm$ 59 & 13.99 $\pm$ 0.99 \\
+MAPPO-Rep & 0.21 $\pm$ 0.14 & 285 $\pm$ 27 & 13.50 $\pm$ 0.54 & 0.19 $\pm$ 0.10 & 319 $\pm$ 32 & 13.06 $\pm$ 0.67 & 0.60 $\pm$ 0.71 & 261 $\pm$ 38 & 14.25 $\pm$ 0.67 & 0.68 $\pm$ 0.78 & 290 $\pm$ 32 & 14.23 $\pm$ 0.56 \\
+\VA & 0.13 $\pm$ 0.13 & 303 $\pm$ 30 & 13.18 $\pm$ 0.64 & 0.15 $\pm$ 0.08 & 330 $\pm$ 34 & 13.08 $\pm$ 0.67 & 0.18 $\pm$ 0.17 & 240 $\pm$ 36 & 14.72 $\pm$ 0.79 & 0.13 $\pm$ 0.10 & 236 $\pm$ 27 & 14.81 $\pm$ 1.07 \\
+Oracle & 0.11 $\pm$ 0.08 & 256 $\pm$ 25 & 13.90 $\pm$ 0.70 & 0.21 $\pm$ 0.21 & 273 $\pm$ 46 & 13.90 $\pm$ 0.58 & 0.31 $\pm$ 0.47 & 236 $\pm$ 61 & 14.80 $\pm$ 0.82 & 0.22 $\pm$ 0.32 & 227 $\pm$ 38 & 15.15 $\pm$ 1.12 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

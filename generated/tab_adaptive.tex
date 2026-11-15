@@ -1,0 +1,25 @@
+\begin{table}[!htb]
+\centering
+\caption{E4: adaptive attackers at run time. Miss rate (\%), mean latency (ms), CPU share lost by honest devices (\%, measured against truthful reporting)
+and, for \VA, the bound of Proposition~\ref{prop:share} evaluated in the same slots (mean $\pm$ 95\% CI).}
+\label{tab:adaptive}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccccccc}
+\toprule
+ & & \multicolumn{4}{c}{$\rho=0.2$} & \multicolumn{4}{c}{$\rho=0.4$} \\
+\textbf{Method} & \textbf{Attacker} & Miss & Lat. & Share lost & Bound & Miss & Lat. & Share lost & Bound \\
+\midrule
+MAPPO & rider & 0.27 $\pm$ 0.10 & 457 $\pm$ 25 & 43.2 $\pm$ 3.4 & -- & 1.11 $\pm$ 0.28 & 587 $\pm$ 37 & 61.1 $\pm$ 4.0 & -- \\
+MAPPO & learned & 0.11 $\pm$ 0.12 & 252 $\pm$ 37 & -0.5 $\pm$ 5.9 & -- & 0.11 $\pm$ 0.10 & 254 $\pm$ 42 & -3.6 $\pm$ 5.6 & -- \\
+MAPPO-Rep & rider & 0.11 $\pm$ 0.08 & 242 $\pm$ 25 & 19.5 $\pm$ 4.0 & -- & 0.12 $\pm$ 0.10 & 274 $\pm$ 50 & 35.1 $\pm$ 5.0 & -- \\
+MAPPO-Rep & learned & 0.09 $\pm$ 0.10 & 239 $\pm$ 30 & 2.8 $\pm$ 5.1 & -- & 0.09 $\pm$ 0.07 & 241 $\pm$ 36 & 3.8 $\pm$ 4.6 & -- \\
+MAPPO-TM & rider & 0.20 $\pm$ 0.15 & 248 $\pm$ 26 & 13.2 $\pm$ 2.4 & -- & 0.97 $\pm$ 0.40 & 328 $\pm$ 43 & 33.0 $\pm$ 2.4 & -- \\
+MAPPO-TM & learned & 0.13 $\pm$ 0.16 & 234 $\pm$ 22 & 5.5 $\pm$ 8.2 & -- & 0.12 $\pm$ 0.12 & 236 $\pm$ 28 & 1.8 $\pm$ 6.4 & -- \\
+\VA & rider & 0.06 $\pm$ 0.07 & 242 $\pm$ 32 & 2.6 $\pm$ 0.5 & 5.7 $\pm$ 0.7 & 0.05 $\pm$ 0.05 & 245 $\pm$ 35 & 3.9 $\pm$ 0.4 & 11.2 $\pm$ 1.1 \\
+\VA & learned & 0.06 $\pm$ 0.07 & 242 $\pm$ 32 & 2.3 $\pm$ 0.5 & 5.7 $\pm$ 0.7 & 0.05 $\pm$ 0.05 & 245 $\pm$ 36 & 3.6 $\pm$ 0.5 & 11.2 $\pm$ 1.1 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

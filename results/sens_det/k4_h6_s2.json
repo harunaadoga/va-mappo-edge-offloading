@@ -1,0 +1,80 @@
+{
+ "args": {
+  "method": "va",
+  "seed": 2,
+  "train_attack": "none",
+  "train_rho": 0.0,
+  "eval": [
+   "none:0",
+   "A2:0.2",
+   "A3rider:0.4"
+  ],
+  "iters": 150,
+  "E": 16,
+  "T": 100,
+  "save": null,
+  "load": "models/va_clean_s2.pt",
+  "atk_iters": 100,
+  "set": [],
+  "eval_set": [
+   "kap=4",
+   "h=6"
+  ],
+  "hp": [],
+  "out": "results/sens_det/k4_h6_s2.json"
+ },
+ "evals": {
+  "none:0": {
+   "energy_per_task": 0.01441237114235078,
+   "energy_dev_per_task": 0.005287754281956865,
+   "energy_sys_per_task": 0.014412371142350779,
+   "latency_mean": 0.2040141015551424,
+   "latency_p95": 0.5,
+   "miss_rate": 0.00010620194726275429,
+   "share_loss_meas": 0.0,
+   "share_loss_bound": 0.0,
+   "false_alarm_rate": 0.0,
+   "detection_rate": null,
+   "detection_delay": null,
+   "trust_honest": 1.0,
+   "trust_comp": null,
+   "defence_us_per_slot": 31.133231098768494,
+   "eval_wall_s": 2.790031190001173
+  },
+  "A2:0.2": {
+   "energy_per_task": 0.014357617408789136,
+   "energy_dev_per_task": 0.0054495117505333306,
+   "energy_sys_per_task": 0.01435761740878913,
+   "latency_mean": 0.1940542760156232,
+   "latency_p95": 0.4,
+   "miss_rate": 1.3945786583676018e-05,
+   "share_loss_meas": -0.15109702553973603,
+   "share_loss_bound": 0.034947993717086026,
+   "false_alarm_rate": 0.0,
+   "detection_rate": 1.0,
+   "detection_delay": 0.0,
+   "trust_honest": 1.0,
+   "trust_comp": 0.05000000000000044,
+   "defence_us_per_slot": 35.16727404833849,
+   "eval_wall_s": 3.026663497003028
+  },
+  "A3rider:0.4": {
+   "energy_per_task": 0.014333297955615143,
+   "energy_dev_per_task": 0.00511342628510169,
+   "energy_sys_per_task": 0.014398269038956104,
+   "latency_mean": 0.20684807294533403,
+   "latency_p95": 0.5,
+   "miss_rate": 4.225578217776498e-05,
+   "share_loss_meas": 0.049547661616924074,
+   "share_loss_bound": 0.13374349881965006,
+   "false_alarm_rate": 0.0,
+   "detection_rate": 0.0,
+   "detection_delay": null,
+   "trust_honest": 1.0,
+   "trust_comp": 0.9993866533785283,
+   "defence_us_per_slot": 34.831197575234306,
+   "eval_wall_s": 2.9849179269804154
+  }
+ },
+ "total_s": 10.98812222480774
+}

@@ -1,0 +1,80 @@
+{
+ "args": {
+  "method": "va",
+  "seed": 0,
+  "train_attack": "none",
+  "train_rho": 0.0,
+  "eval": [
+   "none:0",
+   "A2:0.2",
+   "A3rider:0.4"
+  ],
+  "iters": 150,
+  "E": 16,
+  "T": 100,
+  "save": null,
+  "load": "models/va_clean_s0.pt",
+  "atk_iters": 100,
+  "set": [],
+  "eval_set": [
+   "kap=1",
+   "h=6"
+  ],
+  "hp": [],
+  "out": "results/sens_det/k1_h6_s0.json"
+ },
+ "evals": {
+  "none:0": {
+   "energy_per_task": 0.01394652277506816,
+   "energy_dev_per_task": 0.005560570189481219,
+   "energy_sys_per_task": 0.01394652277506817,
+   "latency_mean": 0.267487323933144,
+   "latency_p95": 0.7000000000000001,
+   "miss_rate": 0.0007405668527742058,
+   "share_loss_meas": 0.0,
+   "share_loss_bound": 0.0,
+   "false_alarm_rate": 0.00056875,
+   "detection_rate": null,
+   "detection_delay": null,
+   "trust_honest": 0.6955400430717833,
+   "trust_comp": null,
+   "defence_us_per_slot": 46.93421091360506,
+   "eval_wall_s": 4.089240116998553
+  },
+  "A2:0.2": {
+   "energy_per_task": 0.01381526976805517,
+   "energy_dev_per_task": 0.005352070081204248,
+   "energy_sys_per_task": 0.013815269768055168,
+   "latency_mean": 0.2611553107593155,
+   "latency_p95": 0.6000000000000001,
+   "miss_rate": 0.0005954519682706974,
+   "share_loss_meas": -0.1756097521277971,
+   "share_loss_bound": 0.03259558858239935,
+   "false_alarm_rate": 0.0005703125,
+   "detection_rate": 1.0,
+   "detection_delay": 0.0,
+   "trust_honest": 0.6922380209941376,
+   "trust_comp": 0.05000000000000044,
+   "defence_us_per_slot": 42.279524514015066,
+   "eval_wall_s": 3.798455880023539
+  },
+  "A3rider:0.4": {
+   "energy_per_task": 0.014073619050728946,
+   "energy_dev_per_task": 0.005494031322456455,
+   "energy_sys_per_task": 0.013943923842458546,
+   "latency_mean": 0.26321243721618254,
+   "latency_p95": 0.6000000000000001,
+   "miss_rate": 0.0005101543320595948,
+   "share_loss_meas": -0.007492656380701907,
+   "share_loss_bound": 0.11976433663842985,
+   "false_alarm_rate": 0.00065625,
+   "detection_rate": 0.140625,
+   "detection_delay": 258.22222222222223,
+   "trust_honest": 0.6956106501256802,
+   "trust_comp": 0.83177807981561,
+   "defence_us_per_slot": 41.282836255049915,
+   "eval_wall_s": 3.566544982022606
+  }
+ },
+ "total_s": 14.213782548904419
+}

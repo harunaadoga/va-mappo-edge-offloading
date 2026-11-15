@@ -1,0 +1,62 @@
+{
+ "args": {
+  "method": "va",
+  "seed": 2,
+  "train_attack": "none",
+  "train_rho": 0.0,
+  "eval": [
+   "none:0",
+   "A1:0.4"
+  ],
+  "iters": 150,
+  "E": 16,
+  "T": 100,
+  "save": null,
+  "load": "models/va_clean_s2.pt",
+  "atk_iters": 100,
+  "set": [],
+  "eval_set": [
+   "delta_s=5",
+   "H=0.5"
+  ],
+  "hp": [],
+  "out": "results/sens_cap/ds5_H0.5_s2.json"
+ },
+ "evals": {
+  "none:0": {
+   "energy_per_task": 0.014402831970228314,
+   "energy_dev_per_task": 0.005431890710420354,
+   "energy_sys_per_task": 0.014402831970228321,
+   "latency_mean": 0.19904900326881492,
+   "latency_p95": 0.5,
+   "miss_rate": 8.15329496611209e-05,
+   "share_loss_meas": 0.0,
+   "share_loss_bound": 0.0,
+   "false_alarm_rate": 0.0,
+   "detection_rate": null,
+   "detection_delay": null,
+   "trust_honest": 0.9892600159845261,
+   "trust_comp": null,
+   "defence_us_per_slot": 33.9236211705914,
+   "eval_wall_s": 2.929096331994515
+  },
+  "A1:0.4": {
+   "energy_per_task": 0.014319131418019306,
+   "energy_dev_per_task": 0.0053195384765736846,
+   "energy_sys_per_task": 0.014391281504614243,
+   "latency_mean": 0.19922409196040966,
+   "latency_p95": 0.5,
+   "miss_rate": 2.3123464303576938e-05,
+   "share_loss_meas": 0.04669183144879674,
+   "share_loss_bound": 0.15830551827765693,
+   "false_alarm_rate": 0.0,
+   "detection_rate": 0.0,
+   "detection_delay": null,
+   "trust_honest": 0.9896111961357805,
+   "trust_comp": 0.989195294742001,
+   "defence_us_per_slot": 33.00523790737013,
+   "eval_wall_s": 2.8615240280050784
+  }
+ },
+ "total_s": 7.99844765663147
+}

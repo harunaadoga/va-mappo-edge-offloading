@@ -1,0 +1,25 @@
+\begin{table}[!htb]
+\centering
+\caption{E5: scalability with five devices per server (three seeds). Miss rate (\%) and energy per task (mJ) of honest devices without attack and under
+run-time attacks at $\rho=0.2$, and the time the defence adds per slot for all $N$ devices in our NumPy implementation.}
+\label{tab:scale}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{rlccccccc}
+\toprule
+ & & \multicolumn{2}{c}{No attack} & \multicolumn{2}{c}{A1} & \multicolumn{2}{c}{A2} & Defence \\
+$N$ & \textbf{Method} & Miss & Energy & Miss & Energy & Miss & Energy & ($\mu$s/slot) \\
+\midrule
+10 & MAPPO & 0.07 $\pm$ 0.04 & 14.12 $\pm$ 1.45 & 0.49 $\pm$ 0.63 & 12.61 $\pm$ 1.64 & 5.56 $\pm$ 1.59 & 12.23 $\pm$ 2.31 & -- \\
+10 & \VA & 0.02 $\pm$ 0.03 & 14.33 $\pm$ 1.08 & 0.03 $\pm$ 0.05 & 14.37 $\pm$ 1.26 & 0.03 $\pm$ 0.04 & 14.27 $\pm$ 1.64 & 37 \\
+20 & MAPPO & 0.14 $\pm$ 0.24 & 13.85 $\pm$ 1.24 & 0.30 $\pm$ 0.17 & 12.73 $\pm$ 0.35 & 4.60 $\pm$ 2.25 & 12.62 $\pm$ 0.32 & -- \\
+20 & \VA & 0.06 $\pm$ 0.13 & 13.96 $\pm$ 1.17 & 0.05 $\pm$ 0.12 & 13.82 $\pm$ 1.16 & 0.06 $\pm$ 0.14 & 13.83 $\pm$ 1.34 & 34 \\
+40 & MAPPO & 0.07 $\pm$ 0.12 & 13.81 $\pm$ 0.67 & 0.41 $\pm$ 0.56 & 12.61 $\pm$ 0.54 & 3.99 $\pm$ 0.48 & 12.64 $\pm$ 0.57 & -- \\
+40 & \VA & 0.03 $\pm$ 0.06 & 13.95 $\pm$ 1.36 & 0.03 $\pm$ 0.05 & 13.99 $\pm$ 1.12 & 0.03 $\pm$ 0.05 & 13.95 $\pm$ 1.24 & 53 \\
+80 & MAPPO & 0.08 $\pm$ 0.09 & 13.65 $\pm$ 0.80 & 0.41 $\pm$ 0.19 & 12.56 $\pm$ 0.74 & 4.78 $\pm$ 1.01 & 12.33 $\pm$ 0.56 & -- \\
+80 & \VA & 0.06 $\pm$ 0.06 & 13.77 $\pm$ 0.19 & 0.06 $\pm$ 0.07 & 13.82 $\pm$ 0.40 & 0.06 $\pm$ 0.06 & 13.76 $\pm$ 0.45 & 47 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

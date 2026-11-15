@@ -1,0 +1,26 @@
+\begin{table}[!htb]
+\centering
+\caption{E1: performance without attack (mean $\pm$ 95\% confidence interval over seeds). The Oracle
+coincides with MAPPO when no device is compromised.}
+\label{tab:clean}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Method} & \textbf{Energy/task (mJ)} & \textbf{Mean latency (ms)} & \textbf{P95 latency (ms)} & \textbf{Miss rate (\%)} \\
+\midrule
+Local & 89.13 $\pm$ 0.54 & 625 $\pm$ 31 & 1000 $\pm$ 0 & 12.63 $\pm$ 1.20 \\
+Offload & 27.51 $\pm$ 0.48 & 289 $\pm$ 31 & 840 $\pm$ 68 & 1.07 $\pm$ 0.32 \\
+Greedy & 29.37 $\pm$ 0.37 & 208 $\pm$ 16 & 600 $\pm$ 0 & 0.00 $\pm$ 0.00 \\
+\midrule
+MAPPO & 13.98 $\pm$ 0.55 & 261 $\pm$ 43 & 640 $\pm$ 167 & 0.14 $\pm$ 0.13 \\
+IPPO & 14.47 $\pm$ 1.67 & 249 $\pm$ 68 & 620 $\pm$ 204 & 0.19 $\pm$ 0.25 \\
+MAPPO-SA & 13.55 $\pm$ 1.42 & 385 $\pm$ 96 & 780 $\pm$ 136 & 0.19 $\pm$ 0.20 \\
+MAPPO-TM & 14.58 $\pm$ 0.54 & 239 $\pm$ 27 & 640 $\pm$ 142 & 0.14 $\pm$ 0.16 \\
+MAPPO-Rep & 14.28 $\pm$ 0.58 & 244 $\pm$ 37 & 600 $\pm$ 124 & 0.10 $\pm$ 0.10 \\
+\VA & 14.14 $\pm$ 0.52 & 246 $\pm$ 37 & 600 $\pm$ 124 & 0.07 $\pm$ 0.07 \\
+Oracle & 13.98 $\pm$ 0.55 & 261 $\pm$ 43 & 640 $\pm$ 167 & 0.14 $\pm$ 0.13 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

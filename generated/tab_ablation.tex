@@ -1,0 +1,22 @@
+\begin{table}[!htb]
+\centering
+\caption{E6: ablation of \VA{}. Left: components disabled at run time for the policy trained without attack. Right: variants trained and evaluated
+under attack. Miss rate (\%) and mean latency (ms) of honest devices at $\rho=0.4$ (mean $\pm$ 95\% CI).}
+\label{tab:ablation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{L{3.6cm}cccccccccc}
+\toprule
+ & \multicolumn{6}{c}{Run-time attack} & \multicolumn{4}{c}{Training-time attack} \\
+ & \multicolumn{2}{c}{No attack} & \multicolumn{2}{c}{A1} & \multicolumn{2}{c}{A2} & \multicolumn{2}{c}{A1} & \multicolumn{2}{c}{A2} \\
+\textbf{Variant} & Miss & Lat. & Miss & Lat. & Miss & Lat. & Miss & Lat. & Miss & Lat. \\
+\midrule
+Full \VA & 0.07 $\pm$ 0.07 & 246 $\pm$ 37 & 0.05 $\pm$ 0.05 & 245 $\pm$ 36 & 0.09 $\pm$ 0.10 & 248 $\pm$ 53 & 0.15 $\pm$ 0.08 & 330 $\pm$ 34 & 0.13 $\pm$ 0.10 & 236 $\pm$ 27 \\
+no CUSUM & 0.07 $\pm$ 0.07 & 246 $\pm$ 37 & 0.05 $\pm$ 0.05 & 245 $\pm$ 36 & 0.09 $\pm$ 0.10 & 248 $\pm$ 53 & 0.15 $\pm$ 0.09 & 330 $\pm$ 34 & 0.12 $\pm$ 0.10 & 232 $\pm$ 24 \\
+no projection/caps & 0.28 $\pm$ 0.34 & 265 $\pm$ 59 & 1.22 $\pm$ 0.08 & 628 $\pm$ 47 & 0.14 $\pm$ 0.15 & 271 $\pm$ 38 & 1.21 $\pm$ 0.19 & 640 $\pm$ 21 & 0.11 $\pm$ 0.12 & 245 $\pm$ 26 \\
+no critic sanitising / trust-weighted update & 0.11 $\pm$ 0.09 & 253 $\pm$ 33 & 0.46 $\pm$ 0.57 & 276 $\pm$ 47 & 0.57 $\pm$ 0.48 & 283 $\pm$ 45 & 0.20 $\pm$ 0.08 & 299 $\pm$ 25 & 0.56 $\pm$ 0.70 & 264 $\pm$ 33 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
