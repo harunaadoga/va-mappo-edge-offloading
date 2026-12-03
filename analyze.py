@@ -222,7 +222,7 @@ for m in LEARNED:
                       fmt(vals(runs, f"{atk}:{rho}", "energy_per_task"), 1e3, 2)]
     rows.append(f"{NAMES[m]} & " + " & ".join(cells) + r" \\")
 hdr = " & ".join(f"\\multicolumn{{3}}{{c}}{{{atk}, $\\rho={rho}$}}" for atk in ("A1", "A2") for rho in ("0.2", "0.4"))
-write("tab_train.tex", r"""\begin{table}[!htb]
+write("tab_train.tex", r"""\begin{sidewaystable}
 \centering
 \caption{E3: policies trained and evaluated under attack. Deadline-miss rate (\%), mean latency (ms) and energy per task (mJ) of honest devices (mean $\pm$ 95\% CI).}
 \label{tab:train}
@@ -238,7 +238,7 @@ write("tab_train.tex", r"""\begin{table}[!htb]
 \bottomrule
 \end{tabular}
 \end{adjustbox}
-\end{table}
+\end{sidewaystable}
 """)
 
 # ------------------------------------------------- E4: adaptive attackers
@@ -287,7 +287,7 @@ for m in ("va", "va_nocusum", "va_noproj", "va_nosanit"):
         runs = tr.get(f"{m}_{atk}_0.4", [])
         cells += [fmt(vals(runs, f"{atk}:0.4", "miss_rate"), 100, 2), fmt(vals(runs, f"{atk}:0.4", "latency_mean"), 1e3, 0)]
     rows.append(("Full " if m == "va" else "") + f"{NAMES[m]} & " + " & ".join(cells) + r" \\")
-write("tab_ablation.tex", r"""\begin{table}[!htb]
+write("tab_ablation.tex", r"""\begin{sidewaystable}
 \centering
 \caption{E6: ablation of \VA{}. Left: components disabled at run time for the policy trained without attack. Right: variants trained and evaluated
 under attack. Miss rate (\%) and mean latency (ms) of honest devices at $\rho=0.4$ (mean $\pm$ 95\% CI).}
@@ -305,7 +305,7 @@ under attack. Miss rate (\%) and mean latency (ms) of honest devices at $\rho=0.
 \bottomrule
 \end{tabular}
 \end{adjustbox}
-\end{table}
+\end{sidewaystable}
 """)
 
 # ------------------------------------------------- E6: detector sensitivity
@@ -406,7 +406,7 @@ $N$ & \textbf{Method} & Miss & Energy & Miss & Energy & Miss & Energy & ($\mu$s/
 fig = [r"""\begin{figure}[!htb]
 \centering
 \begin{tikzpicture}
-\begin{axis}[width=\columnwidth, height=5.2cm, xlabel={Training iteration}, ylabel={Mean reward per slot},
+\begin{axis}[width=0.95\columnwidth, height=5.2cm, xlabel={Training iteration}, ylabel={Mean reward per slot},
   tick label style={font=\scriptsize}, label style={font=\scriptsize}, grid=major, grid style={gray!20},
   legend style={font=\scriptsize, legend columns=3, at={(0.5,-0.32)}, anchor=north}, no markers]"""]
 for m in ("mappo", "ippo", "sa", "tm", "rep", "va"):
